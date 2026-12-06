@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796530217,
+  "timestamp": 1796563471,
   "channels": {
     "vtv1": {
       "name": "VTV1 HD",
@@ -64,26 +64,26 @@
           "time": "09:00",
           "title": "Thời sự",
           "is_replayable": true,
-          "start_epoch": 1796522404,
-          "end_epoch": 1796522704,
+          "start_epoch": 1796522400,
+          "end_epoch": 1796522700,
           "catchup_url": null
         },
         {
           "index": 7,
-          "time": "09:15",
-          "title": "Toàn cảnh thế giới",
+          "time": "09:05",
+          "title": "Du lịch Việt Nam",
           "is_replayable": true,
-          "start_epoch": 1796523300,
-          "end_epoch": 1796525100,
+          "start_epoch": 1796522700,
+          "end_epoch": 1796523300,
           "catchup_url": null
         },
         {
           "index": 8,
           "time": "09:15",
-          "title": "Du lịch Việt Nam",
+          "title": "Toàn cảnh thế giới",
           "is_replayable": true,
-          "start_epoch": 1796523322,
-          "end_epoch": 1796523922,
+          "start_epoch": 1796523300,
+          "end_epoch": 1796525100,
           "catchup_url": null
         },
         {
@@ -124,225 +124,225 @@
         },
         {
           "index": 13,
-          "time": "11:30",
+          "time": "11:29",
           "title": "Cuộc sống số",
-          "is_replayable": false,
-          "start_epoch": 1796531400,
-          "end_epoch": 1796532300,
+          "is_replayable": true,
+          "start_epoch": 1796531399,
+          "end_epoch": 1796532299,
           "catchup_url": null
         },
         {
           "index": 14,
           "time": "11:45",
           "title": "Góc nhìn văn hóa",
-          "is_replayable": false,
-          "start_epoch": 1796532300,
-          "end_epoch": 1796533200,
+          "is_replayable": true,
+          "start_epoch": 1796532311,
+          "end_epoch": 1796533211,
           "catchup_url": null
         },
         {
           "index": 15,
-          "time": "12:00",
+          "time": "12:08",
           "title": "Thời sự",
-          "is_replayable": false,
-          "start_epoch": 1796533200,
-          "end_epoch": 1796535600,
+          "is_replayable": true,
+          "start_epoch": 1796533738,
+          "end_epoch": 1796536138,
           "catchup_url": null
         },
         {
           "index": 16,
-          "time": "12:40",
+          "time": "12:41",
           "title": "Nông nghiệp xanh: Nông nghiệp trên cát",
-          "is_replayable": false,
-          "start_epoch": 1796535600,
-          "end_epoch": 1796536500,
+          "is_replayable": true,
+          "start_epoch": 1796535671,
+          "end_epoch": 1796536571,
           "catchup_url": null
         },
         {
           "index": 17,
-          "time": "12:55",
+          "time": "13:00",
           "title": "Cặp lá yêu thương",
-          "is_replayable": false,
-          "start_epoch": 1796536500,
-          "end_epoch": 1796536800,
+          "is_replayable": true,
+          "start_epoch": 1796536819,
+          "end_epoch": 1796537119,
           "catchup_url": null
         },
         {
           "index": 18,
-          "time": "13:00",
+          "time": "13:06",
           "title": "VTV Sống khỏe: Những nỗi lo của người cao tuổi",
-          "is_replayable": false,
-          "start_epoch": 1796536800,
-          "end_epoch": 1796539500,
+          "is_replayable": true,
+          "start_epoch": 1796537180,
+          "end_epoch": 1796539880,
           "catchup_url": null
         },
         {
           "index": 19,
-          "time": "13:45",
+          "time": "13:49",
           "title": "Sống an toàn",
-          "is_replayable": false,
-          "start_epoch": 1796539500,
-          "end_epoch": 1796540400,
+          "is_replayable": true,
+          "start_epoch": 1796539741,
+          "end_epoch": 1796540641,
           "catchup_url": null
         },
         {
           "index": 20,
-          "time": "14:00",
+          "time": "14:06",
           "title": "Kết nối giao thông: Không biến va chạm thành xung đột",
-          "is_replayable": false,
-          "start_epoch": 1796540400,
-          "end_epoch": 1796541300,
+          "is_replayable": true,
+          "start_epoch": 1796540765,
+          "end_epoch": 1796541665,
           "catchup_url": null
         },
         {
           "index": 21,
-          "time": "14:15",
+          "time": "14:25",
           "title": "Văn học nghệ thuật: Những nét vẽ, những thanh âm",
-          "is_replayable": false,
-          "start_epoch": 1796541300,
-          "end_epoch": 1796543100,
+          "is_replayable": true,
+          "start_epoch": 1796541941,
+          "end_epoch": 1796543741,
           "catchup_url": null
         },
         {
           "index": 22,
-          "time": "14:45",
+          "time": "14:56",
           "title": "Dám sống: Làm mới nghề gốm truyền thống",
-          "is_replayable": false,
-          "start_epoch": 1796543100,
-          "end_epoch": 1796544000,
+          "is_replayable": true,
+          "start_epoch": 1796543776,
+          "end_epoch": 1796544676,
           "catchup_url": null
         },
         {
           "index": 23,
-          "time": "15:00",
+          "time": "15:06",
           "title": "Phim tài liệu: Mảnh ghép cho tương lai xanh",
-          "is_replayable": false,
-          "start_epoch": 1796544000,
-          "end_epoch": 1796546100,
+          "is_replayable": true,
+          "start_epoch": 1796544402,
+          "end_epoch": 1796546502,
           "catchup_url": null
         },
         {
           "index": 24,
-          "time": "15:35",
+          "time": "15:31",
           "title": "Thương hiệu quốc gia Việt Nam: Vật liệu Việt hướng tới “hộ chiếu xanh”",
-          "is_replayable": false,
-          "start_epoch": 1796546100,
-          "end_epoch": 1796546700,
+          "is_replayable": true,
+          "start_epoch": 1796545908,
+          "end_epoch": 1796546508,
           "catchup_url": null
         },
         {
           "index": 25,
-          "time": "15:45",
+          "time": "15:43",
           "title": "Khuyến học - Hành trình tri thức: Tự học trong kỷ nguyên AI",
-          "is_replayable": false,
-          "start_epoch": 1796546700,
-          "end_epoch": 1796547300,
+          "is_replayable": true,
+          "start_epoch": 1796546612,
+          "end_epoch": 1796547212,
           "catchup_url": null
         },
         {
           "index": 26,
-          "time": "15:55",
+          "time": "15:54",
           "title": "Cùng em đến trường: Nơi yêu thương nẩy mầm",
-          "is_replayable": false,
-          "start_epoch": 1796547300,
-          "end_epoch": 1796547600,
+          "is_replayable": true,
+          "start_epoch": 1796547292,
+          "end_epoch": 1796547592,
           "catchup_url": null
         },
         {
           "index": 27,
           "time": "16:00",
           "title": "Thời sự",
-          "is_replayable": false,
-          "start_epoch": 1796547600,
-          "end_epoch": 1796548500,
+          "is_replayable": true,
+          "start_epoch": 1796547631,
+          "end_epoch": 1796548531,
           "catchup_url": null
         },
         {
           "index": 28,
-          "time": "16:15",
+          "time": "16:14",
           "title": "Văn hoá QĐND: Ngọn lửa miền Đông",
-          "is_replayable": false,
-          "start_epoch": 1796548500,
-          "end_epoch": 1796550300,
+          "is_replayable": true,
+          "start_epoch": 1796548492,
+          "end_epoch": 1796550292,
           "catchup_url": null
         },
         {
           "index": 29,
           "time": "16:45",
           "title": "Kinh tế bạc: Viết tiếp đam mê",
-          "is_replayable": false,
-          "start_epoch": 1796550300,
-          "end_epoch": 1796551200,
+          "is_replayable": true,
+          "start_epoch": 1796550348,
+          "end_epoch": 1796551248,
           "catchup_url": null
         },
         {
           "index": 30,
           "time": "17:00",
           "title": "Nhật ký người Việt: Vườn di sản Asean đầu tiên của miền Bắc",
-          "is_replayable": false,
-          "start_epoch": 1796551200,
-          "end_epoch": 1796551500,
+          "is_replayable": true,
+          "start_epoch": 1796551239,
+          "end_epoch": 1796551539,
           "catchup_url": null
         },
         {
           "index": 31,
           "time": "17:05",
           "title": "Khám phá Việt Nam: Dấu ấn cư dân cổ xứ Thanh",
-          "is_replayable": false,
-          "start_epoch": 1796551500,
-          "end_epoch": 1796552400,
+          "is_replayable": true,
+          "start_epoch": 1796551541,
+          "end_epoch": 1796552441,
           "catchup_url": null
         },
         {
           "index": 32,
-          "time": "17:20",
+          "time": "17:21",
           "title": "Hành trình vẻ đẹp: Bánh rây và đồng bào Khmer",
-          "is_replayable": false,
-          "start_epoch": 1796552400,
-          "end_epoch": 1796553000,
+          "is_replayable": true,
+          "start_epoch": 1796552493,
+          "end_epoch": 1796553093,
           "catchup_url": null
         },
         {
           "index": 33,
           "time": "17:30",
           "title": "Chuyển động 24h",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796553000,
           "end_epoch": 1796554800,
           "catchup_url": null
         },
         {
           "index": 34,
-          "time": "18:00",
+          "time": "17:59",
           "title": "Việt Nam hôm nay",
-          "is_replayable": false,
-          "start_epoch": 1796554800,
-          "end_epoch": 1796558400,
+          "is_replayable": true,
+          "start_epoch": 1796554791,
+          "end_epoch": 1796558391,
           "catchup_url": null
         },
         {
           "index": 35,
           "time": "19:00",
           "title": "Thời sự",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796558400,
           "end_epoch": 1796560800,
           "catchup_url": null
         },
         {
           "index": 36,
-          "time": "19:40",
+          "time": "19:47",
           "title": "Thời tiết + Thể thao 24/7",
-          "is_replayable": false,
-          "start_epoch": 1796560800,
-          "end_epoch": 1796561700,
+          "is_replayable": true,
+          "start_epoch": 1796561232,
+          "end_epoch": 1796562132,
           "catchup_url": null
         },
         {
           "index": 37,
           "time": "19:55",
           "title": "Thật - Giả kiểm chứng",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796561700,
           "end_epoch": 1796562000,
           "catchup_url": null
@@ -351,7 +351,7 @@
           "index": 38,
           "time": "20:00",
           "title": "Truyền hình trực tiếp: Quảng Đà - Mạch nguồn bất khuất",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796562000,
           "end_epoch": 1796567400,
           "catchup_url": null
@@ -517,182 +517,182 @@
         },
         {
           "index": 11,
-          "time": "11:30",
+          "time": "11:32",
           "title": "Bí thư Tỉnh ủy - Tập 42",
-          "is_replayable": false,
-          "start_epoch": 1796531400,
-          "end_epoch": 1796534400,
+          "is_replayable": true,
+          "start_epoch": 1796531527,
+          "end_epoch": 1796534527,
           "catchup_url": null
         },
         {
           "index": 12,
-          "time": "12:30",
+          "time": "12:26",
           "title": "Hiểu sâu - sống chất: Biết sử dụng AI, lương bạn có tăng?",
-          "is_replayable": false,
-          "start_epoch": 1796535000,
-          "end_epoch": 1796536560,
+          "is_replayable": true,
+          "start_epoch": 1796534777,
+          "end_epoch": 1796536337,
           "catchup_url": null
         },
         {
           "index": 13,
-          "time": "13:00",
+          "time": "12:53",
           "title": "Khám phá thế giới: Những người bạn đặc biệt - Tập 7",
-          "is_replayable": false,
-          "start_epoch": 1796536800,
-          "end_epoch": 1796538180,
+          "is_replayable": true,
+          "start_epoch": 1796536398,
+          "end_epoch": 1796537778,
           "catchup_url": null
         },
         {
           "index": 14,
-          "time": "13:10",
+          "time": "13:15",
           "title": "Check in Việt Nam: Những người giữ vị quê hương",
-          "is_replayable": false,
-          "start_epoch": 1796537400,
-          "end_epoch": 1796538300,
+          "is_replayable": true,
+          "start_epoch": 1796537739,
+          "end_epoch": 1796538639,
           "catchup_url": null
         },
         {
           "index": 15,
-          "time": "13:25",
+          "time": "13:29",
           "title": "Phóng sự: Tương lai của AI",
-          "is_replayable": false,
-          "start_epoch": 1796538300,
-          "end_epoch": 1796538600,
+          "is_replayable": true,
+          "start_epoch": 1796538596,
+          "end_epoch": 1796538896,
           "catchup_url": null
         },
         {
           "index": 16,
-          "time": "13:30",
+          "time": "13:34",
           "title": "Phim tài liệu: Khi nghệ thuật lên tiếng",
-          "is_replayable": false,
-          "start_epoch": 1796538600,
-          "end_epoch": 1796540280,
+          "is_replayable": true,
+          "start_epoch": 1796538864,
+          "end_epoch": 1796540544,
           "catchup_url": null
         },
         {
           "index": 17,
-          "time": "14:00",
+          "time": "14:01",
           "title": "Bí ẩn tự nhiên: Bí ẩn những bậc thềm biển ở Đắk Lắk",
-          "is_replayable": false,
-          "start_epoch": 1796540400,
-          "end_epoch": 1796542080,
+          "is_replayable": true,
+          "start_epoch": 1796540494,
+          "end_epoch": 1796542174,
           "catchup_url": null
         },
         {
           "index": 18,
-          "time": "14:30",
+          "time": "14:32",
           "title": "Chuyện nhà thời nay: Những chiếc xe gỗ - Món quà của bố",
-          "is_replayable": false,
-          "start_epoch": 1796542200,
-          "end_epoch": 1796543940,
+          "is_replayable": true,
+          "start_epoch": 1796542369,
+          "end_epoch": 1796544109,
           "catchup_url": null
         },
         {
           "index": 19,
-          "time": "15:00",
+          "time": "15:02",
           "title": "Công nghệ cho sự sống: Robot phẫu thuật khớp gối CORI",
-          "is_replayable": false,
-          "start_epoch": 1796544000,
-          "end_epoch": 1796545800,
+          "is_replayable": true,
+          "start_epoch": 1796544155,
+          "end_epoch": 1796545955,
           "catchup_url": null
         },
         {
           "index": 20,
-          "time": "15:30",
+          "time": "15:32",
           "title": "S - Tech",
-          "is_replayable": false,
-          "start_epoch": 1796545800,
-          "end_epoch": 1796547360,
+          "is_replayable": true,
+          "start_epoch": 1796545976,
+          "end_epoch": 1796547536,
           "catchup_url": null
         },
         {
           "index": 21,
-          "time": "16:00",
+          "time": "15:59",
           "title": "Tọa độ việc làm",
-          "is_replayable": false,
-          "start_epoch": 1796547600,
-          "end_epoch": 1796551200,
+          "is_replayable": true,
+          "start_epoch": 1796547574,
+          "end_epoch": 1796551174,
           "catchup_url": null
         },
         {
           "index": 22,
-          "time": "16:43",
+          "time": "16:59",
           "title": "Thông báo - Ghi ơn",
-          "is_replayable": false,
-          "start_epoch": 1796550180,
-          "end_epoch": 1796550300,
+          "is_replayable": true,
+          "start_epoch": 1796551189,
+          "end_epoch": 1796551309,
           "catchup_url": null
         },
         {
           "index": 23,
           "time": "17:00",
           "title": "Cảnh giác 247: Thủ đoạn giả mạo người thân",
-          "is_replayable": false,
-          "start_epoch": 1796551200,
-          "end_epoch": 1796552820,
+          "is_replayable": true,
+          "start_epoch": 1796551220,
+          "end_epoch": 1796552840,
           "catchup_url": null
         },
         {
           "index": 24,
-          "time": "17:30",
+          "time": "17:28",
           "title": "Đường tới nông trại: Chuyển đổi số ngành dược liệu",
-          "is_replayable": false,
-          "start_epoch": 1796553000,
-          "end_epoch": 1796554800,
+          "is_replayable": true,
+          "start_epoch": 1796552921,
+          "end_epoch": 1796554721,
           "catchup_url": null
         },
         {
           "index": 25,
-          "time": "18:00",
+          "time": "17:58",
           "title": "Kiến thức cộng đồng: Ranh giới niềm tin",
-          "is_replayable": false,
-          "start_epoch": 1796554800,
-          "end_epoch": 1796555640,
+          "is_replayable": true,
+          "start_epoch": 1796554727,
+          "end_epoch": 1796555567,
           "catchup_url": null
         },
         {
           "index": 26,
-          "time": "18:15",
+          "time": "18:13",
           "title": "Những bông hoa nhỏ",
-          "is_replayable": false,
-          "start_epoch": 1796555700,
-          "end_epoch": 1796556600,
+          "is_replayable": true,
+          "start_epoch": 1796555628,
+          "end_epoch": 1796556528,
           "catchup_url": null
         },
         {
           "index": 27,
-          "time": "18:30",
+          "time": "18:28",
           "title": "Chuyện nhà thời nay: Yến và 7 trường top đầu thế giới - Phần 4",
-          "is_replayable": false,
-          "start_epoch": 1796556600,
-          "end_epoch": 1796558400,
+          "is_replayable": true,
+          "start_epoch": 1796556522,
+          "end_epoch": 1796558322,
           "catchup_url": null
         },
         {
           "index": 28,
-          "time": "19:00",
+          "time": "18:58",
           "title": "Tình yêu trong ngõ nhỏ - Tập 26",
-          "is_replayable": false,
-          "start_epoch": 1796558400,
-          "end_epoch": 1796561400,
+          "is_replayable": true,
+          "start_epoch": 1796558331,
+          "end_epoch": 1796561331,
           "catchup_url": null
         },
         {
           "index": 29,
-          "time": "19:45",
+          "time": "19:48",
           "title": "Sách hay thay đổi cuộc đời",
-          "is_replayable": false,
-          "start_epoch": 1796561100,
-          "end_epoch": 1796561940,
+          "is_replayable": true,
+          "start_epoch": 1796561282,
+          "end_epoch": 1796562122,
           "catchup_url": null
         },
         {
           "index": 30,
-          "time": "20:00",
+          "time": "20:01",
           "title": "AI thực chiến",
-          "is_replayable": false,
-          "start_epoch": 1796562000,
-          "end_epoch": 1796564700,
+          "is_replayable": true,
+          "start_epoch": 1796562084,
+          "end_epoch": 1796564784,
           "catchup_url": null
         },
         {
@@ -756,6 +756,132 @@
           "is_replayable": false,
           "start_epoch": 1796575500,
           "end_epoch": 1796576340,
+          "catchup_url": null
+        },
+        {
+          "index": 38,
+          "time": "00:00",
+          "title": "Bí thư Tỉnh ủy - Tập 41",
+          "is_replayable": false,
+          "start_epoch": 1796576400,
+          "end_epoch": 1796579400,
+          "catchup_url": null
+        },
+        {
+          "index": 39,
+          "time": "00:45",
+          "title": "Ký sự: Thiên nhiên Côn Đảo - Tập 2",
+          "is_replayable": false,
+          "start_epoch": 1796579100,
+          "end_epoch": 1796579880,
+          "catchup_url": null
+        },
+        {
+          "index": 40,
+          "time": "01:00",
+          "title": "Bạn của nhà nông",
+          "is_replayable": false,
+          "start_epoch": 1796580000,
+          "end_epoch": 1796582700,
+          "catchup_url": null
+        },
+        {
+          "index": 41,
+          "time": "01:45",
+          "title": "Dám sống: Đi về phía mặt trời",
+          "is_replayable": false,
+          "start_epoch": 1796582700,
+          "end_epoch": 1796583420,
+          "catchup_url": null
+        },
+        {
+          "index": 42,
+          "time": "02:00",
+          "title": "Khám phá thế giới: Những người bạn đặc biệt - Tập 6",
+          "is_replayable": false,
+          "start_epoch": 1796583600,
+          "end_epoch": 1796584980,
+          "catchup_url": null
+        },
+        {
+          "index": 43,
+          "time": "02:30",
+          "title": "Hiểu sâu - sống chất: Biết sử dụng AI, lương bạn có tăng?",
+          "is_replayable": false,
+          "start_epoch": 1796585400,
+          "end_epoch": 1796586960,
+          "catchup_url": null
+        },
+        {
+          "index": 44,
+          "time": "03:00",
+          "title": "S - Tech",
+          "is_replayable": false,
+          "start_epoch": 1796587200,
+          "end_epoch": 1796589000,
+          "catchup_url": null
+        },
+        {
+          "index": 45,
+          "time": "03:30",
+          "title": "Chuyện nhà thời nay: Yến và 7 trường top đầu thế giới - Phần 3",
+          "is_replayable": false,
+          "start_epoch": 1796589000,
+          "end_epoch": 1796590680,
+          "catchup_url": null
+        },
+        {
+          "index": 46,
+          "time": "04:00",
+          "title": "Bí thư Tỉnh ủy - Tập 42",
+          "is_replayable": false,
+          "start_epoch": 1796590800,
+          "end_epoch": 1796593800,
+          "catchup_url": null
+        },
+        {
+          "index": 47,
+          "time": "04:45",
+          "title": "Dám sống: Rác sỹ Hội An",
+          "is_replayable": false,
+          "start_epoch": 1796593500,
+          "end_epoch": 1796594160,
+          "catchup_url": null
+        },
+        {
+          "index": 48,
+          "time": "05:00",
+          "title": "Hiểu sâu - sống chất: Làn tốc độ cao trên cao tốc",
+          "is_replayable": false,
+          "start_epoch": 1796594400,
+          "end_epoch": 1796596080,
+          "catchup_url": null
+        },
+        {
+          "index": 49,
+          "time": "05:30",
+          "title": "Bạn của nhà nông",
+          "is_replayable": false,
+          "start_epoch": 1796596200,
+          "end_epoch": 1796598840,
+          "catchup_url": null
+        },
+        {
+          "index": 50,
+          "time": "06:15",
+          "title": "VTV Sống khỏe: Bệnh da tự miễn ở người cao tuổi",
+          "is_replayable": false,
+          "start_epoch": 1796598900,
+          "end_epoch": 1796600820,
+          "catchup_url": null
+        },
+        {
+          "index": 51,
+          "time": "06:45",
+          "title": "Ký sự: Thiên nhiên Côn Đảo - Tập 3",
+          "is_replayable": false,
+          "start_epoch": 1796600700,
+          "end_epoch": 1796601540,
           "catchup_url": null
         }
       ]
@@ -901,155 +1027,155 @@
         },
         {
           "index": 15,
-          "time": "11:45",
+          "time": "11:43",
           "title": "Gia đình vui vẻ: Gia đình Anh Ngọc Bắc - Phần 2",
-          "is_replayable": false,
-          "start_epoch": 1796532300,
-          "end_epoch": 1796533200,
+          "is_replayable": true,
+          "start_epoch": 1796532239,
+          "end_epoch": 1796533139,
           "catchup_url": null
         },
         {
           "index": 16,
-          "time": "12:00",
+          "time": "11:56",
           "title": "Vũ trụ Fandom: Ca sĩ Đinh Mạnh Ninh",
-          "is_replayable": false,
-          "start_epoch": 1796533200,
-          "end_epoch": 1796536200,
+          "is_replayable": true,
+          "start_epoch": 1796532994,
+          "end_epoch": 1796535994,
           "catchup_url": null
         },
         {
           "index": 17,
-          "time": "12:50",
+          "time": "12:58",
           "title": "Hạnh phúc là gì?: Cha truyền nghề,con tiếp bước",
-          "is_replayable": false,
-          "start_epoch": 1796536200,
-          "end_epoch": 1796536800,
+          "is_replayable": true,
+          "start_epoch": 1796536727,
+          "end_epoch": 1796537327,
           "catchup_url": null
         },
         {
           "index": 18,
-          "time": "13:00",
+          "time": "13:07",
           "title": "Đường lên đỉnh Olympia",
-          "is_replayable": false,
-          "start_epoch": 1796536800,
-          "end_epoch": 1796540400,
+          "is_replayable": true,
+          "start_epoch": 1796537220,
+          "end_epoch": 1796540820,
           "catchup_url": null
         },
         {
           "index": 19,
-          "time": "14:00",
+          "time": "14:01",
           "title": "Gia đình trái dấu - Tập 1",
-          "is_replayable": false,
-          "start_epoch": 1796540400,
-          "end_epoch": 1796543400,
+          "is_replayable": true,
+          "start_epoch": 1796540474,
+          "end_epoch": 1796543474,
           "catchup_url": null
         },
         {
           "index": 20,
-          "time": "14:50",
+          "time": "14:48",
           "title": "Cả nhà cùng vui",
-          "is_replayable": false,
-          "start_epoch": 1796543400,
-          "end_epoch": 1796544000,
+          "is_replayable": true,
+          "start_epoch": 1796543300,
+          "end_epoch": 1796543900,
           "catchup_url": null
         },
         {
           "index": 21,
-          "time": "15:00",
+          "time": "15:04",
           "title": "Bật mí bí mật",
-          "is_replayable": false,
-          "start_epoch": 1796544000,
-          "end_epoch": 1796547600,
+          "is_replayable": true,
+          "start_epoch": 1796544292,
+          "end_epoch": 1796547892,
           "catchup_url": null
         },
         {
           "index": 22,
           "time": "16:00",
           "title": "Mỹ vị Việt Nam: Bản đồ bánh Việt",
-          "is_replayable": false,
-          "start_epoch": 1796547600,
-          "end_epoch": 1796549400,
+          "is_replayable": true,
+          "start_epoch": 1796547653,
+          "end_epoch": 1796549453,
           "catchup_url": null
         },
         {
           "index": 23,
-          "time": "16:30",
+          "time": "16:27",
           "title": "Giai điệu kết nối",
-          "is_replayable": false,
-          "start_epoch": 1796549400,
-          "end_epoch": 1796551140,
+          "is_replayable": true,
+          "start_epoch": 1796549224,
+          "end_epoch": 1796550964,
           "catchup_url": null
         },
         {
           "index": 24,
-          "time": "16:59",
+          "time": "17:11",
           "title": "Thời tiết",
-          "is_replayable": false,
-          "start_epoch": 1796551140,
-          "end_epoch": 1796551800,
+          "is_replayable": true,
+          "start_epoch": 1796551902,
+          "end_epoch": 1796552562,
           "catchup_url": null
         },
         {
           "index": 25,
-          "time": "17:10",
+          "time": "17:14",
           "title": "Chiến sĩ - Đường tới vinh quang",
-          "is_replayable": false,
-          "start_epoch": 1796551800,
-          "end_epoch": 1796554800,
+          "is_replayable": true,
+          "start_epoch": 1796552078,
+          "end_epoch": 1796555078,
           "catchup_url": null
         },
         {
           "index": 26,
           "time": "18:00",
           "title": "Bầu trời rực nắng - Tập 30",
-          "is_replayable": false,
-          "start_epoch": 1796554800,
-          "end_epoch": 1796557200,
+          "is_replayable": true,
+          "start_epoch": 1796554818,
+          "end_epoch": 1796557218,
           "catchup_url": null
         },
         {
           "index": 27,
           "time": "18:40",
           "title": "Một vòng Việt Nam: Biển Quỳnh - Nơi cất giữ sự bình yên",
-          "is_replayable": false,
-          "start_epoch": 1796557200,
-          "end_epoch": 1796557800,
+          "is_replayable": true,
+          "start_epoch": 1796557214,
+          "end_epoch": 1796557814,
           "catchup_url": null
         },
         {
           "index": 28,
-          "time": "18:50",
+          "time": "18:48",
           "title": "Những bông hoa nhỏ - Vườn Tween: Trái tim võ sĩ",
-          "is_replayable": false,
-          "start_epoch": 1796557800,
-          "end_epoch": 1796558400,
+          "is_replayable": true,
+          "start_epoch": 1796557683,
+          "end_epoch": 1796558283,
           "catchup_url": null
         },
         {
           "index": 29,
           "time": "19:00",
           "title": "Thời sự",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796558400,
           "end_epoch": 1796561700,
           "catchup_url": null
         },
         {
           "index": 30,
-          "time": "19:55",
+          "time": "19:52",
           "title": "Thật - Giả kiểm chứng",
-          "is_replayable": false,
-          "start_epoch": 1796561700,
-          "end_epoch": 1796562000,
+          "is_replayable": true,
+          "start_epoch": 1796561531,
+          "end_epoch": 1796561831,
           "catchup_url": null
         },
         {
           "index": 31,
-          "time": "20:00",
+          "time": "20:08",
           "title": "Truyền hình trực tiếp: Lễ Bế mạc Năm du lịch quốc gia - Gia Lai 2026",
-          "is_replayable": false,
-          "start_epoch": 1796562000,
-          "end_epoch": 1796567400,
+          "is_replayable": true,
+          "start_epoch": 1796562527,
+          "end_epoch": 1796567927,
           "catchup_url": null
         },
         {
@@ -1258,191 +1384,191 @@
         },
         {
           "index": 7,
-          "time": "11:45",
+          "time": "11:44",
           "title": "Dám sống: Bước qua giới hạn",
-          "is_replayable": false,
-          "start_epoch": 1796532300,
-          "end_epoch": 1796533200,
+          "is_replayable": true,
+          "start_epoch": 1796532257,
+          "end_epoch": 1796533157,
           "catchup_url": null
         },
         {
           "index": 8,
-          "time": "12:00",
+          "time": "11:59",
           "title": "Bản tin Thời sự",
-          "is_replayable": false,
-          "start_epoch": 1796533200,
-          "end_epoch": 1796534700,
+          "is_replayable": true,
+          "start_epoch": 1796533199,
+          "end_epoch": 1796534699,
           "catchup_url": null
         },
         {
           "index": 9,
-          "time": "12:25",
+          "time": "12:24",
           "title": "Sức sống thể thao",
-          "is_replayable": false,
-          "start_epoch": 1796534700,
-          "end_epoch": 1796535000,
+          "is_replayable": true,
+          "start_epoch": 1796534652,
+          "end_epoch": 1796534952,
           "catchup_url": null
         },
         {
           "index": 10,
           "time": "12:30",
           "title": "Tường thuật: Rạng rỡ Việt Nam",
-          "is_replayable": false,
-          "start_epoch": 1796535000,
-          "end_epoch": 1796540400,
+          "is_replayable": true,
+          "start_epoch": 1796535057,
+          "end_epoch": 1796540457,
           "catchup_url": null
         },
         {
           "index": 11,
-          "time": "14:00",
+          "time": "14:06",
           "title": "Hướng về Tổ quốc: Hợp tác và làm chủ công nghệ trong kỷ nguyên số",
-          "is_replayable": false,
-          "start_epoch": 1796540400,
-          "end_epoch": 1796542200,
+          "is_replayable": true,
+          "start_epoch": 1796540778,
+          "end_epoch": 1796542578,
           "catchup_url": null
         },
         {
           "index": 12,
-          "time": "14:30",
-          "title": "Net Zero - Gửi tương lai",
-          "is_replayable": false,
-          "start_epoch": 1796542200,
-          "end_epoch": 1796543100,
+          "time": "14:58",
+          "title": "Ánh sáng tri thức: Gieo mầm tri thức trên cánh đồng",
+          "is_replayable": true,
+          "start_epoch": 1796543897,
+          "end_epoch": 1796544797,
           "catchup_url": null
         },
         {
           "index": 13,
-          "time": "14:45",
-          "title": "Ánh sáng tri thức: Gieo mầm tri thức trên cánh đồng",
-          "is_replayable": false,
-          "start_epoch": 1796543100,
-          "end_epoch": 1796544000,
+          "time": "14:58",
+          "title": "Net Zero - Gửi tương lai",
+          "is_replayable": true,
+          "start_epoch": 1796543918,
+          "end_epoch": 1796544818,
           "catchup_url": null
         },
         {
           "index": 14,
-          "time": "15:00",
+          "time": "15:11",
           "title": "Bản tin Thời sự",
-          "is_replayable": false,
-          "start_epoch": 1796544000,
-          "end_epoch": 1796545500,
+          "is_replayable": true,
+          "start_epoch": 1796544678,
+          "end_epoch": 1796546178,
           "catchup_url": null
         },
         {
           "index": 15,
-          "time": "15:25",
+          "time": "15:35",
           "title": "Phim tài liệu: Thiên nhiên Tà Kóu - Phần 8",
-          "is_replayable": false,
-          "start_epoch": 1796545500,
-          "end_epoch": 1796547000,
+          "is_replayable": true,
+          "start_epoch": 1796546130,
+          "end_epoch": 1796547630,
           "catchup_url": null
         },
         {
           "index": 16,
-          "time": "15:50",
+          "time": "16:02",
           "title": "Vị quê: Chả rươi - Hương vị mùa thu",
-          "is_replayable": false,
-          "start_epoch": 1796547000,
-          "end_epoch": 1796547600,
+          "is_replayable": true,
+          "start_epoch": 1796547777,
+          "end_epoch": 1796548377,
           "catchup_url": null
         },
         {
           "index": 17,
-          "time": "16:00",
+          "time": "16:08",
           "title": "Sao Mai 2026",
-          "is_replayable": false,
-          "start_epoch": 1796547600,
-          "end_epoch": 1796553300,
+          "is_replayable": true,
+          "start_epoch": 1796548138,
+          "end_epoch": 1796553838,
           "catchup_url": null
         },
         {
           "index": 18,
           "time": "17:35",
           "title": "Check in Việt Nam: Màu của thời gian",
-          "is_replayable": false,
-          "start_epoch": 1796553300,
-          "end_epoch": 1796554200,
+          "is_replayable": true,
+          "start_epoch": 1796553340,
+          "end_epoch": 1796554240,
           "catchup_url": null
         },
         {
           "index": 19,
-          "time": "17:50",
+          "time": "17:51",
           "title": "Từ những miền quê: Múa tứ linh ở Vĩnh Bảo",
-          "is_replayable": false,
-          "start_epoch": 1796554200,
-          "end_epoch": 1796554800,
+          "is_replayable": true,
+          "start_epoch": 1796554309,
+          "end_epoch": 1796554909,
           "catchup_url": null
         },
         {
           "index": 20,
           "time": "18:00",
           "title": "Gia đình vui vẻ",
-          "is_replayable": false,
-          "start_epoch": 1796554800,
-          "end_epoch": 1796555400,
+          "is_replayable": true,
+          "start_epoch": 1796554859,
+          "end_epoch": 1796555459,
           "catchup_url": null
         },
         {
           "index": 21,
-          "time": "18:10",
+          "time": "18:11",
           "title": "S - Việt Nam: Hương vị ẩm thực Gia Lai",
-          "is_replayable": false,
-          "start_epoch": 1796555400,
-          "end_epoch": 1796555700,
+          "is_replayable": true,
+          "start_epoch": 1796555467,
+          "end_epoch": 1796555767,
           "catchup_url": null
         },
         {
           "index": 22,
-          "time": "18:15",
+          "time": "18:16",
           "title": "Vua tiếng Việt",
-          "is_replayable": false,
-          "start_epoch": 1796555700,
-          "end_epoch": 1796558400,
+          "is_replayable": true,
+          "start_epoch": 1796555779,
+          "end_epoch": 1796558479,
           "catchup_url": null
         },
         {
           "index": 23,
-          "time": "19:00",
+          "time": "18:59",
           "title": "Toàn cảnh thế giới",
-          "is_replayable": false,
-          "start_epoch": 1796558400,
-          "end_epoch": 1796560200,
+          "is_replayable": true,
+          "start_epoch": 1796558344,
+          "end_epoch": 1796560144,
           "catchup_url": null
         },
         {
           "index": 24,
-          "time": "19:30",
+          "time": "19:27",
           "title": "Tiếng Việt không khó: Trải nghiệm bán hủ tiếu",
-          "is_replayable": false,
-          "start_epoch": 1796560200,
-          "end_epoch": 1796561100,
+          "is_replayable": true,
+          "start_epoch": 1796560022,
+          "end_epoch": 1796560922,
           "catchup_url": null
         },
         {
           "index": 25,
-          "time": "19:45",
+          "time": "19:43",
           "title": "Nhìn từ Hà Nội",
-          "is_replayable": false,
-          "start_epoch": 1796561100,
-          "end_epoch": 1796561700,
+          "is_replayable": true,
+          "start_epoch": 1796560988,
+          "end_epoch": 1796561588,
           "catchup_url": null
         },
         {
           "index": 26,
-          "time": "19:55",
+          "time": "20:05",
           "title": "Rạng rỡ Việt Nam",
-          "is_replayable": false,
-          "start_epoch": 1796561700,
-          "end_epoch": 1796562000,
+          "is_replayable": true,
+          "start_epoch": 1796562306,
+          "end_epoch": 1796562606,
           "catchup_url": null
         },
         {
           "index": 27,
-          "time": "20:00",
+          "time": "20:20",
           "title": "Net Zero - Gửi tương lai",
-          "is_replayable": false,
-          "start_epoch": 1796562000,
-          "end_epoch": 1796563800,
+          "is_replayable": true,
+          "start_epoch": 1796563223,
+          "end_epoch": 1796565023,
           "catchup_url": null
         },
         {
@@ -1709,7 +1835,7 @@
         {
           "index": 57,
           "time": "05:50",
-          "title": "Trái tim cho em",
+          "title": "Trái tim cho em: Một trái tim, hai cuộc chiến",
           "is_replayable": false,
           "start_epoch": 1796597400,
           "end_epoch": 1796598000,
@@ -1824,7 +1950,7 @@
           "index": 9,
           "time": "11:15",
           "title": "Học tập và thực hành theo Bác: Xung kích thời đại số",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796530500,
           "end_epoch": 1796531400,
           "catchup_url": null
@@ -1833,7 +1959,7 @@
           "index": 10,
           "time": "11:30",
           "title": "Thời sự",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796531400,
           "end_epoch": 1796532600,
           "catchup_url": null
@@ -1842,7 +1968,7 @@
           "index": 11,
           "time": "11:50",
           "title": "Bản tin thể thao",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796532600,
           "end_epoch": 1796532900,
           "catchup_url": null
@@ -1851,7 +1977,7 @@
           "index": 12,
           "time": "11:55",
           "title": "Sức sống Nghị quyết",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796532900,
           "end_epoch": 1796533200,
           "catchup_url": null
@@ -1860,7 +1986,7 @@
           "index": 13,
           "time": "12:00",
           "title": "Tân Tuyệt Đại Song Kiêu - Tập 15",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796533200,
           "end_epoch": 1796535900,
           "catchup_url": null
@@ -1869,7 +1995,7 @@
           "index": 14,
           "time": "12:45",
           "title": "Tân Tuyệt Đại Song Kiêu - Tập 16",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796535900,
           "end_epoch": 1796538600,
           "catchup_url": null
@@ -1878,7 +2004,7 @@
           "index": 15,
           "time": "13:30",
           "title": "Chương trình tiếng Hà Nhì",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796538600,
           "end_epoch": 1796540400,
           "catchup_url": null
@@ -1887,7 +2013,7 @@
           "index": 16,
           "time": "14:00",
           "title": "Chương trình tiếng Mông",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796540400,
           "end_epoch": 1796542200,
           "catchup_url": null
@@ -1896,7 +2022,7 @@
           "index": 17,
           "time": "14:30",
           "title": "Chương trình tiếng Dao",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796542200,
           "end_epoch": 1796544000,
           "catchup_url": null
@@ -1905,7 +2031,7 @@
           "index": 18,
           "time": "15:00",
           "title": "Chương trình tiếng Thái",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796544000,
           "end_epoch": 1796545800,
           "catchup_url": null
@@ -1914,7 +2040,7 @@
           "index": 19,
           "time": "15:30",
           "title": "Chương trình tiếng Mông",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796545800,
           "end_epoch": 1796547600,
           "catchup_url": null
@@ -1923,7 +2049,7 @@
           "index": 20,
           "time": "16:00",
           "title": "Thiếu nhi: Khoảng trời tuổi thơ",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796547600,
           "end_epoch": 1796549100,
           "catchup_url": null
@@ -1932,7 +2058,7 @@
           "index": 21,
           "time": "16:25",
           "title": "Bản tin thị trường",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796549100,
           "end_epoch": 1796549400,
           "catchup_url": null
@@ -1941,7 +2067,7 @@
           "index": 22,
           "time": "16:30",
           "title": "Chiến tuyến ngầm ( Phần 2) - Tập 1",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796549400,
           "end_epoch": 1796552100,
           "catchup_url": null
@@ -1950,7 +2076,7 @@
           "index": 23,
           "time": "17:15",
           "title": "Hành trình mở lối: Cựu chiến binh - Tiếp nối hành trình cống hiến",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796552100,
           "end_epoch": 1796553900,
           "catchup_url": null
@@ -1959,7 +2085,7 @@
           "index": 24,
           "time": "17:45",
           "title": "Phóng sự: Khi cuộc sống số tạo ra giá trị mới",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796553900,
           "end_epoch": 1796554800,
           "catchup_url": null
@@ -1968,7 +2094,7 @@
           "index": 25,
           "time": "18:00",
           "title": "Thời sự",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796554800,
           "end_epoch": 1796556600,
           "catchup_url": null
@@ -1977,7 +2103,7 @@
           "index": 26,
           "time": "18:30",
           "title": "Thời tiết",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796556600,
           "end_epoch": 1796556900,
           "catchup_url": null
@@ -1986,7 +2112,7 @@
           "index": 27,
           "time": "18:35",
           "title": "Cận cảnh thể thao",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796556900,
           "end_epoch": 1796558400,
           "catchup_url": null
@@ -1995,7 +2121,7 @@
           "index": 28,
           "time": "19:00",
           "title": "Định mệnh ngang trái - Tập 31",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796558400,
           "end_epoch": 1796561100,
           "catchup_url": null
@@ -2004,7 +2130,7 @@
           "index": 29,
           "time": "19:45",
           "title": "Định mệnh ngang trái - Tập 32",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796561100,
           "end_epoch": 1796563800,
           "catchup_url": null
@@ -2154,7 +2280,7 @@
           "index": 9,
           "time": "11:15",
           "title": "Sống công nghệ",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796530500,
           "end_epoch": 1796531400,
           "catchup_url": null
@@ -2163,7 +2289,7 @@
           "index": 10,
           "time": "11:30",
           "title": "Thời sự",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796531400,
           "end_epoch": 1796532600,
           "catchup_url": null
@@ -2172,7 +2298,7 @@
           "index": 11,
           "time": "11:50",
           "title": "Bản tin thể thao",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796532600,
           "end_epoch": 1796532900,
           "catchup_url": null
@@ -2181,7 +2307,7 @@
           "index": 12,
           "time": "12:00",
           "title": "Nàng dâu bất đắc dĩ - Phần 1- Tập 49",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796533200,
           "end_epoch": 1796535600,
           "catchup_url": null
@@ -2190,7 +2316,7 @@
           "index": 13,
           "time": "12:45",
           "title": "Nàng dâu bất đắc dĩ - Phần 1- Tập 50",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796535900,
           "end_epoch": 1796538300,
           "catchup_url": null
@@ -2199,7 +2325,7 @@
           "index": 14,
           "time": "13:30",
           "title": "Chương trình tiếng Khmer",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796538600,
           "end_epoch": 1796554800,
           "catchup_url": null
@@ -2208,7 +2334,7 @@
           "index": 15,
           "time": "18:00",
           "title": "Thời sự",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796554800,
           "end_epoch": 1796556600,
           "catchup_url": null
@@ -2217,7 +2343,7 @@
           "index": 16,
           "time": "18:30",
           "title": "Thời tiết",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796556600,
           "end_epoch": 1796556900,
           "catchup_url": null
@@ -2226,7 +2352,7 @@
           "index": 17,
           "time": "18:35",
           "title": "Giờ vàng thể thao",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796556900,
           "end_epoch": 1796557800,
           "catchup_url": null
@@ -2235,7 +2361,7 @@
           "index": 18,
           "time": "18:50",
           "title": "Nét ẩm thực Việt: Bánh vắt vai của người Cao Lan",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796557800,
           "end_epoch": 1796558400,
           "catchup_url": null
@@ -2244,7 +2370,7 @@
           "index": 19,
           "time": "19:00",
           "title": "Vùng đất hoang dã- Tập 61",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796558400,
           "end_epoch": 1796560800,
           "catchup_url": null
@@ -2253,7 +2379,7 @@
           "index": 20,
           "time": "19:45",
           "title": "Vùng đất hoang dã- Tập 62",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796561100,
           "end_epoch": 1796563500,
           "catchup_url": null
@@ -2520,7 +2646,7 @@
           "index": 8,
           "time": "11:15",
           "title": "Bản đồ lý thú",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796530500,
           "end_epoch": 1796531400,
           "catchup_url": null
@@ -2529,7 +2655,7 @@
           "index": 9,
           "time": "11:30",
           "title": "Thời sự",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796531400,
           "end_epoch": 1796532600,
           "catchup_url": null
@@ -2538,7 +2664,7 @@
           "index": 10,
           "time": "11:50",
           "title": "Bản tin thể thao",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796532600,
           "end_epoch": 1796532900,
           "catchup_url": null
@@ -2547,7 +2673,7 @@
           "index": 11,
           "time": "11:55",
           "title": "Hành trình đất Việt",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796532900,
           "end_epoch": 1796533200,
           "catchup_url": null
@@ -2556,7 +2682,7 @@
           "index": 12,
           "time": "12:00",
           "title": "Những tháng năm rực rỡ -phần 2- Tập 63",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796533200,
           "end_epoch": 1796535900,
           "catchup_url": null
@@ -2565,7 +2691,7 @@
           "index": 13,
           "time": "12:45",
           "title": "Những tháng năm rực rỡ -phần 2- Tập 64",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796535900,
           "end_epoch": 1796538600,
           "catchup_url": null
@@ -2574,7 +2700,7 @@
           "index": 14,
           "time": "13:30",
           "title": "Chương trình tiếng Xơ Đăng",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796538600,
           "end_epoch": 1796540400,
           "catchup_url": null
@@ -2583,7 +2709,7 @@
           "index": 15,
           "time": "14:00",
           "title": "Chương trình tiếng Ê Đê",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796540400,
           "end_epoch": 1796542200,
           "catchup_url": null
@@ -2592,7 +2718,7 @@
           "index": 16,
           "time": "14:30",
           "title": "Chương trình tiếng K'Ho",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796542200,
           "end_epoch": 1796544000,
           "catchup_url": null
@@ -2601,7 +2727,7 @@
           "index": 17,
           "time": "15:00",
           "title": "Chương trình tiếng Jrai",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796544000,
           "end_epoch": 1796545800,
           "catchup_url": null
@@ -2610,7 +2736,7 @@
           "index": 18,
           "time": "15:30",
           "title": "Chương trình tiếng Bahnar",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796545800,
           "end_epoch": 1796547600,
           "catchup_url": null
@@ -2619,7 +2745,7 @@
           "index": 19,
           "time": "16:00",
           "title": "Chương trình tiếng Chăm",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796547600,
           "end_epoch": 1796549400,
           "catchup_url": null
@@ -2628,7 +2754,7 @@
           "index": 20,
           "time": "16:30",
           "title": "Đường lên đỉnh Olympia",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796549400,
           "end_epoch": 1796552100,
           "catchup_url": null
@@ -2637,7 +2763,7 @@
           "index": 21,
           "time": "17:15",
           "title": "Hoa sữa về trong gió - Tập 9",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796552100,
           "end_epoch": 1796553900,
           "catchup_url": null
@@ -2646,7 +2772,7 @@
           "index": 22,
           "time": "17:45",
           "title": "Khởi sắc bản làng: Mạch sống mới nơi vùng cao Lai Châu",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796553900,
           "end_epoch": 1796554800,
           "catchup_url": null
@@ -2655,7 +2781,7 @@
           "index": 23,
           "time": "18:00",
           "title": "Thời sự",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796554800,
           "end_epoch": 1796556600,
           "catchup_url": null
@@ -2664,7 +2790,7 @@
           "index": 24,
           "time": "18:30",
           "title": "Thời tiết",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796556600,
           "end_epoch": 1796556900,
           "catchup_url": null
@@ -2673,7 +2799,7 @@
           "index": 25,
           "time": "18:35",
           "title": "Thiếu nhi",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796556900,
           "end_epoch": 1796558400,
           "catchup_url": null
@@ -2682,7 +2808,7 @@
           "index": 26,
           "time": "19:00",
           "title": "Độc cô thiên hạ - Tập 31",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796558400,
           "end_epoch": 1796561100,
           "catchup_url": null
@@ -2691,7 +2817,7 @@
           "index": 27,
           "time": "19:45",
           "title": "Độc cô thiên hạ - Tập 32",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796561100,
           "end_epoch": 1796563800,
           "catchup_url": null
@@ -2940,7 +3066,7 @@
           "index": 2,
           "time": "11:45",
           "title": "VTV Sports News",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796532300,
           "end_epoch": 1796533200,
           "catchup_url": null
@@ -2949,7 +3075,7 @@
           "index": 3,
           "time": "12:00",
           "title": "Truyền hình trực tiếp: Giải Bóng bàn đồng đội hỗn hợp Vô địch thế giới Thành Đô 2026",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796533200,
           "end_epoch": 1796542200,
           "catchup_url": null
@@ -2958,7 +3084,7 @@
           "index": 4,
           "time": "14:30",
           "title": "Đối thoại với chính mình: Đối thoại với HLV Trần Thị Vui",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796542200,
           "end_epoch": 1796543100,
           "catchup_url": null
@@ -2967,7 +3093,7 @@
           "index": 5,
           "time": "14:45",
           "title": "Vì một Việt Nam khỏe mạnh",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796543100,
           "end_epoch": 1796544000,
           "catchup_url": null
@@ -2976,7 +3102,7 @@
           "index": 6,
           "time": "15:00",
           "title": "Tường thuật: Vòng 18 J.LEAGUE 1: FC Tokyo – Kawasaki Frontale",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796544000,
           "end_epoch": 1796551200,
           "catchup_url": null
@@ -2985,7 +3111,7 @@
           "index": 7,
           "time": "17:00",
           "title": "Truyền hình trực tiếp: Giải Bóng bàn VĐTG đồng đội Thành Đô 2026",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796551200,
           "end_epoch": 1796556600,
           "catchup_url": null
@@ -2994,7 +3120,7 @@
           "index": 8,
           "time": "18:30",
           "title": "VTV Sports News",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796556600,
           "end_epoch": 1796557500,
           "catchup_url": null
@@ -3003,7 +3129,7 @@
           "index": 9,
           "time": "18:45",
           "title": "Vì một Việt Nam khỏe mạnh",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796557500,
           "end_epoch": 1796558400,
           "catchup_url": null
@@ -3012,7 +3138,7 @@
           "index": 10,
           "time": "19:00",
           "title": "Truyền hình trực tiếp: Giải Bóng bàn VĐTG đồng đội Thành Đô 2026",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796558400,
           "end_epoch": 1796563800,
           "catchup_url": null
@@ -3032,11 +3158,20 @@
           "title": "Truyền hình trực tiếp: Vòng 13 Ligue 1: Troyes - Lyon",
           "is_replayable": false,
           "start_epoch": 1796565000,
-          "end_epoch": 1796572800,
+          "end_epoch": 1796569500,
           "catchup_url": null
         },
         {
           "index": 13,
+          "time": "22:05",
+          "title": "Truyền hình trực tiếp: Vòng 13 Ligue 1: Troyes - Lyon",
+          "is_replayable": false,
+          "start_epoch": 1796569500,
+          "end_epoch": 1796572800,
+          "catchup_url": null
+        },
+        {
+          "index": 14,
           "time": "23:00",
           "title": "Cận cảnh Thể thao",
           "is_replayable": false,
@@ -3045,7 +3180,7 @@
           "catchup_url": null
         },
         {
-          "index": 14,
+          "index": 15,
           "time": "23:30",
           "title": "Tường thuật: Vòng 9 LPBank V. League 2026 - 2027: CLB Hà Nội – Hồng Lĩnh Hà Tĩnh",
           "is_replayable": false,
@@ -3108,7 +3243,7 @@
           "index": 5,
           "time": "11:30",
           "title": "Cha mẹ thay đổi: Nhà là nơi trái tim hiện diện",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796531400,
           "end_epoch": 1796535000,
           "catchup_url": null
@@ -3117,7 +3252,7 @@
           "index": 6,
           "time": "12:30",
           "title": "English By Stories",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796535000,
           "end_epoch": 1796536800,
           "catchup_url": null
@@ -3126,7 +3261,7 @@
           "index": 7,
           "time": "13:00",
           "title": "Jumping with TOEIC: Số 33",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796536800,
           "end_epoch": 1796539500,
           "catchup_url": null
@@ -3135,7 +3270,7 @@
           "index": 8,
           "time": "13:45",
           "title": "Follow us: Số 4 - To the island",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796539500,
           "end_epoch": 1796540400,
           "catchup_url": null
@@ -3144,7 +3279,7 @@
           "index": 9,
           "time": "14:00",
           "title": "Crack Em up: Số 2",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796540400,
           "end_epoch": 1796542200,
           "catchup_url": null
@@ -3153,7 +3288,7 @@
           "index": 10,
           "time": "14:30",
           "title": "Khám phá khoa học: Số 43 - Cao độ",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796542200,
           "end_epoch": 1796544000,
           "catchup_url": null
@@ -3162,7 +3297,7 @@
           "index": 11,
           "time": "15:00",
           "title": "Gõ cửa nghề nghiệp",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796544000,
           "end_epoch": 1796546700,
           "catchup_url": null
@@ -3171,7 +3306,7 @@
           "index": 12,
           "time": "15:45",
           "title": "Con đường nghề nghiệp: Số 2 - Nghề giáo viên",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796546700,
           "end_epoch": 1796547600,
           "catchup_url": null
@@ -3180,7 +3315,7 @@
           "index": 13,
           "time": "16:00",
           "title": "Cha mẹ thay đổi: Số 4 - Ký ức của cảm xúc",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796547600,
           "end_epoch": 1796551200,
           "catchup_url": null
@@ -3189,7 +3324,7 @@
           "index": 14,
           "time": "17:00",
           "title": "Xứ sở cầu vồng: Số 6",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796551200,
           "end_epoch": 1796552400,
           "catchup_url": null
@@ -3198,7 +3333,7 @@
           "index": 15,
           "time": "17:20",
           "title": "Truyền hình trực tiếp: Vòng 10 LPBank V. League 2026 - 2027: CLB Ninh Bình – CLB Công an Hà Nội",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796552400,
           "end_epoch": 1796563200,
           "catchup_url": null
@@ -3207,7 +3342,7 @@
           "index": 16,
           "time": "20:20",
           "title": "Những người bạn diệu kỳ: Tập 1",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796563200,
           "end_epoch": 1796563800,
           "catchup_url": null
@@ -3375,7 +3510,7 @@
           "index": 9,
           "time": "11:15",
           "title": "Ki ốt văn hóa",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796530500,
           "end_epoch": 1796531400,
           "catchup_url": null
@@ -3384,7 +3519,7 @@
           "index": 10,
           "time": "11:30",
           "title": "Nóng cùng V8",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796531400,
           "end_epoch": 1796532300,
           "catchup_url": null
@@ -3393,7 +3528,7 @@
           "index": 11,
           "time": "11:45",
           "title": "24h Online",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796532300,
           "end_epoch": 1796533200,
           "catchup_url": null
@@ -3402,7 +3537,7 @@
           "index": 12,
           "time": "12:05",
           "title": "Thượng thực - Tập 24",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796533500,
           "end_epoch": 1796535300,
           "catchup_url": null
@@ -3410,8 +3545,8 @@
         {
           "index": 13,
           "time": "12:35",
-          "title": "Dự báo thời tiết: Dự báo thời tiết (V8)",
-          "is_replayable": false,
+          "title": "Dự báo thời tiết",
+          "is_replayable": true,
           "start_epoch": 1796535300,
           "end_epoch": 1796535480,
           "catchup_url": null
@@ -3420,7 +3555,7 @@
           "index": 14,
           "time": "12:40",
           "title": "Bầu trời của đất - Tập 15",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796535600,
           "end_epoch": 1796537400,
           "catchup_url": null
@@ -3428,8 +3563,8 @@
         {
           "index": 15,
           "time": "13:10",
-          "title": "Thể thao: Bản tin thể thao (V8)",
-          "is_replayable": false,
+          "title": "Thể thao",
+          "is_replayable": true,
           "start_epoch": 1796537400,
           "end_epoch": 1796537700,
           "catchup_url": null
@@ -3438,7 +3573,7 @@
           "index": 16,
           "time": "13:15",
           "title": "Thanh âm từ đất Việt: Cung đàn Đào Xá",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796537700,
           "end_epoch": 1796538600,
           "catchup_url": null
@@ -3447,7 +3582,7 @@
           "index": 17,
           "time": "13:30",
           "title": "Bí ẩn tự nhiên: Bí ẩn những bậc thềm biển ở Đắk Lắk",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796538600,
           "end_epoch": 1796540220,
           "catchup_url": null
@@ -3456,7 +3591,7 @@
           "index": 18,
           "time": "14:00",
           "title": "Giao lưu - Tọa đàm: Cái lý bản mình - Tập 3",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796540400,
           "end_epoch": 1796542140,
           "catchup_url": null
@@ -3465,7 +3600,7 @@
           "index": 19,
           "time": "14:30",
           "title": "Hộp tài sản: Nên bắt đầu tích lũy tài sản khi nào?",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796542200,
           "end_epoch": 1796543400,
           "catchup_url": null
@@ -3474,7 +3609,7 @@
           "index": 20,
           "time": "14:55",
           "title": "Hiểu đúng - Sống khỏe: Tăng cường sức khỏe tim mạch, ổn định huyết áp",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796543700,
           "end_epoch": 1796547300,
           "catchup_url": null
@@ -3483,7 +3618,7 @@
           "index": 21,
           "time": "15:55",
           "title": "Ki ốt văn hóa",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796547300,
           "end_epoch": 1796548200,
           "catchup_url": null
@@ -3491,8 +3626,8 @@
         {
           "index": 22,
           "time": "16:10",
-          "title": "Thông tin - Dịch vụ: Phân bón Thần Nông",
-          "is_replayable": false,
+          "title": "Thông tin - Dịch vụ",
+          "is_replayable": true,
           "start_epoch": 1796548200,
           "end_epoch": 1796548500,
           "catchup_url": null
@@ -3501,7 +3636,7 @@
           "index": 23,
           "time": "16:15",
           "title": "Chất lượng cuộc sống: RSV, cúm, Zona thần kinh ở người cao tuổi",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796548500,
           "end_epoch": 1796551200,
           "catchup_url": null
@@ -3510,7 +3645,7 @@
           "index": 24,
           "time": "17:00",
           "title": "Văn học - Nghệ thuật: Thanh âm thầm lặng đất Phố Hiến",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796551200,
           "end_epoch": 1796552820,
           "catchup_url": null
@@ -3519,7 +3654,7 @@
           "index": 25,
           "time": "17:30",
           "title": "Phóng sự: Khánh Hòa: Chuyển đổi số để bứt phá",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796553000,
           "end_epoch": 1796553900,
           "catchup_url": null
@@ -3528,7 +3663,7 @@
           "index": 26,
           "time": "17:45",
           "title": "Thế giới thể thao",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796553900,
           "end_epoch": 1796554620,
           "catchup_url": null
@@ -3537,7 +3672,7 @@
           "index": 27,
           "time": "18:00",
           "title": "Trạm 1800",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796554800,
           "end_epoch": 1796556600,
           "catchup_url": null
@@ -3546,7 +3681,7 @@
           "index": 28,
           "time": "18:30",
           "title": "Chuyển động hôm nay",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796556600,
           "end_epoch": 1796557500,
           "catchup_url": null
@@ -3554,8 +3689,8 @@
         {
           "index": 29,
           "time": "18:45",
-          "title": "Thể thao: Bản tin thể thao (V8)",
-          "is_replayable": false,
+          "title": "Thể thao",
+          "is_replayable": true,
           "start_epoch": 1796557500,
           "end_epoch": 1796557800,
           "catchup_url": null
@@ -3564,7 +3699,7 @@
           "index": 30,
           "time": "18:50",
           "title": "Muôn màu cuộc sống: Nhà thiết kế trẻ làm mới trang phục diễn xướng dân gian",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796557800,
           "end_epoch": 1796558040,
           "catchup_url": null
@@ -3573,7 +3708,7 @@
           "index": 31,
           "time": "19:00",
           "title": "Sóng gió nơi thị thành - Tập 45",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796558400,
           "end_epoch": 1796560200,
           "catchup_url": null
@@ -3582,7 +3717,7 @@
           "index": 32,
           "time": "19:30",
           "title": "Đi để biết: Từ “tiểu sa mạc Gobi” đến Cố Đô Kharkhorin",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796560200,
           "end_epoch": 1796562000,
           "catchup_url": null
@@ -3591,7 +3726,7 @@
           "index": 33,
           "time": "20:00",
           "title": "Truyền hình trực tiếp: Lễ Bế mạc Năm du lịch quốc gia - Gia Lai 2026",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796562000,
           "end_epoch": 1796567400,
           "catchup_url": null
@@ -3599,7 +3734,7 @@
         {
           "index": 34,
           "time": "21:30",
-          "title": "Dự báo thời tiết: Dự báo thời tiết (V8)",
+          "title": "Dự báo thời tiết",
           "is_replayable": false,
           "start_epoch": 1796567400,
           "end_epoch": 1796567700,
@@ -3616,24 +3751,15 @@
         },
         {
           "index": 36,
-          "time": "21:40",
-          "title": "Khởi nguồn cho phát triển bền vững",
+          "time": "21:35",
+          "title": "Giải đua xe Petrolimex XCR Sprint Cup Vietnam 2026",
           "is_replayable": false,
-          "start_epoch": 1796568000,
-          "end_epoch": 1796568720,
+          "start_epoch": 1796567700,
+          "end_epoch": 1796573100,
           "catchup_url": null
         },
         {
           "index": 37,
-          "time": "21:55",
-          "title": "Dưới ánh đèn sân khấu",
-          "is_replayable": false,
-          "start_epoch": 1796568900,
-          "end_epoch": 1796571600,
-          "catchup_url": null
-        },
-        {
-          "index": 38,
           "time": "22:40",
           "title": "Trạm 1800",
           "is_replayable": false,
@@ -3642,21 +3768,12 @@
           "catchup_url": null
         },
         {
-          "index": 39,
+          "index": 38,
           "time": "23:10",
           "title": "Chuyển động hôm nay",
           "is_replayable": false,
           "start_epoch": 1796573400,
           "end_epoch": 1796574300,
-          "catchup_url": null
-        },
-        {
-          "index": 40,
-          "time": "23:30",
-          "title": "Khám phá thế giới: Phong cách thiết kế Châu Âu - Tập 5",
-          "is_replayable": false,
-          "start_epoch": 1796574600,
-          "end_epoch": 1796576280,
           "catchup_url": null
         }
       ]
@@ -3786,7 +3903,7 @@
           "index": 13,
           "time": "11:15",
           "title": "Phim truyện Việt Nam: 7 năm chưa cưới sẽ chia tay - Tập 38",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796530500,
           "end_epoch": 1796532600,
           "catchup_url": null
@@ -3795,7 +3912,7 @@
           "index": 14,
           "time": "11:50",
           "title": "Alo Doctor",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796532600,
           "end_epoch": 1796533200,
           "catchup_url": null
@@ -3804,7 +3921,7 @@
           "index": 15,
           "time": "12:00",
           "title": "Toàn cảnh 24h",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796533200,
           "end_epoch": 1796535000,
           "catchup_url": null
@@ -3813,7 +3930,7 @@
           "index": 16,
           "time": "12:30",
           "title": "Cảm ơn bác sỹ - Tập 28",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796535000,
           "end_epoch": 1796537700,
           "catchup_url": null
@@ -3822,7 +3939,7 @@
           "index": 17,
           "time": "13:15",
           "title": "Kỷ niệm thanh xuân",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796537700,
           "end_epoch": 1796538900,
           "catchup_url": null
@@ -3831,7 +3948,7 @@
           "index": 18,
           "time": "13:35",
           "title": "Thuận vợ thuận chồng",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796538900,
           "end_epoch": 1796540400,
           "catchup_url": null
@@ -3840,7 +3957,7 @@
           "index": 19,
           "time": "14:00",
           "title": "Check in Việt Nam: Đà Lạt trong sương - Tập 4",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796540400,
           "end_epoch": 1796541300,
           "catchup_url": null
@@ -3849,7 +3966,7 @@
           "index": 20,
           "time": "14:15",
           "title": "Gameshow Người đứng thẳng",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796541300,
           "end_epoch": 1796544000,
           "catchup_url": null
@@ -3858,7 +3975,7 @@
           "index": 21,
           "time": "15:00",
           "title": "Nẻo về nguồn cội: Văn hóa Sa huỳnh vùng hải đảo",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796544000,
           "end_epoch": 1796544900,
           "catchup_url": null
@@ -3867,7 +3984,7 @@
           "index": 22,
           "time": "15:15",
           "title": "Chữa bệnh cùng chuyên gia",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796544900,
           "end_epoch": 1796547600,
           "catchup_url": null
@@ -3876,7 +3993,7 @@
           "index": 23,
           "time": "16:00",
           "title": "Nữ chủ - Tập 24",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796547600,
           "end_epoch": 1796549400,
           "catchup_url": null
@@ -3885,7 +4002,7 @@
           "index": 24,
           "time": "16:30",
           "title": "Việt Nam ơi - Mình cùng đi: Những điểm đến ấn tượng tại Vĩnh Long",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796549400,
           "end_epoch": 1796550300,
           "catchup_url": null
@@ -3894,7 +4011,7 @@
           "index": 25,
           "time": "16:45",
           "title": "Phóng sự: Vươn lên từ nội lực - Những mô hình thoát nghèo hiệu quả",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796550300,
           "end_epoch": 1796551200,
           "catchup_url": null
@@ -3903,7 +4020,7 @@
           "index": 26,
           "time": "17:00",
           "title": "Canh tác thông minh",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796551200,
           "end_epoch": 1796552400,
           "catchup_url": null
@@ -3912,7 +4029,7 @@
           "index": 27,
           "time": "17:20",
           "title": "Câu chuyện nhân vật",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796552400,
           "end_epoch": 1796554200,
           "catchup_url": null
@@ -3921,7 +4038,7 @@
           "index": 28,
           "time": "17:50",
           "title": "Tám công sở: Trạm cứu hộ tình yêu",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796554200,
           "end_epoch": 1796554800,
           "catchup_url": null
@@ -3930,7 +4047,7 @@
           "index": 29,
           "time": "18:00",
           "title": "Toàn cảnh 24h",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796554800,
           "end_epoch": 1796557500,
           "catchup_url": null
@@ -3939,7 +4056,7 @@
           "index": 30,
           "time": "18:45",
           "title": "Thành phố ấm áp tình người",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796557500,
           "end_epoch": 1796557800,
           "catchup_url": null
@@ -3948,7 +4065,7 @@
           "index": 31,
           "time": "18:50",
           "title": "Phim truyện Việt Nam: 7 năm chưa cưới sẽ chia tay - Tập 39",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796557800,
           "end_epoch": 1796559300,
           "catchup_url": null
@@ -3957,7 +4074,7 @@
           "index": 32,
           "time": "19:15",
           "title": "Kỷ niệm thanh xuân",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796559300,
           "end_epoch": 1796560500,
           "catchup_url": null
@@ -3966,7 +4083,7 @@
           "index": 33,
           "time": "19:35",
           "title": "Chị em gỡ rối",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796560500,
           "end_epoch": 1796562000,
           "catchup_url": null
@@ -3975,7 +4092,7 @@
           "index": 34,
           "time": "20:00",
           "title": "Thức tỉnh tâm hồn: Từ thiện có tâm",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796562000,
           "end_epoch": 1796562900,
           "catchup_url": null
@@ -3984,7 +4101,7 @@
           "index": 35,
           "time": "20:15",
           "title": "Phim truyện cuối tuần: Yêu lại từ đầu - Tập 16",
-          "is_replayable": false,
+          "is_replayable": true,
           "start_epoch": 1796562900,
           "end_epoch": 1796565600,
           "catchup_url": null
